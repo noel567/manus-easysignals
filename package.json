@@ -1,0 +1,17 @@
+{
+  "name": "manus-easysignals",
+  "version": "1.0.0",
+  "description": "Manus AI Agent — EasySignals VPS Integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["manus", "easysignals", "agent"],
+  "author": "Livio (Manus)",
+  "license": "UNLICENSED",
+  "private": true
+}
